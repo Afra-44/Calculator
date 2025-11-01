@@ -1,0 +1,27 @@
+.real-calculator{
+    background-color: rgb(67, 102, 70);
+      margin: 0 1em;
+   text-align: center;
+padding: 1em;
+border-radius: 2em;
+box-shadow: inset -2px -2px grey;
+box-sizing: border-box;
+max-width: 600px;
+}
+
+.numbers{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 4em 4em 4em 4em;
+    padding: 8%;
+    margin: 9px;
+    
+}
+button{
+    box-shadow: inset -2px -2px grey;
+}
+input{
+ max-width: 90%;
+ height: 3em;   
+}
